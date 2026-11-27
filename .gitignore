@@ -1,0 +1,15 @@
+# KiCad backups and lock files
+*-backups/
+*.lck
+*.bak
+_autosave-*
+
+# KiCad local workspace state & cache
+*.kicad_prl
+fp-info-cache
+
+# Temporary / OS files
+*.tmp
+*.swp
+*~
+.DS_Store
