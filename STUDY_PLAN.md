@@ -8,11 +8,11 @@
 ## Phase 0：环境搭建与电路零基础（Stage 0）
 
 - [x] 初始化 `PCBstudy` Git 仓库、`.gitignore` 与学习文档脚手架
-- [ ] 在 Ubuntu 22.04 通过官方 PPA（`ppa:kicad/kicad-10.0-releases`）或 Flathub 安装 KiCad 10，运行 `kicad-cli --version` 验证成功
-- [ ] 在 KiCad 插件管理器（`Plugin and Content Manager`）中安装 `JLCPCB Fabrication Toolkit` 插件
-- [ ] 阅读 [`docs/stage0-circuit-basics.md`](docs/stage0-circuit-basics.md)，建立电压 / 电流 / 电阻 / 功率与闭合回路直觉
-- [ ] 独立完成手卡文末 3 道手算题（LED 限流与 BOM 归一化、LDO 发热估算、USB-C 双独立 5.1 kΩ 原因）
-- [ ] 在 Wokwi 或 Tinkercad 仿真搭一次「按钮控制 LED」电路，加深对限流与上下拉电阻的直觉
+- [x] 在 Ubuntu 22.04 通过官方 PPA（`ppa:kicad/kicad-10.0-releases`）或 Flathub 安装 KiCad 10，运行 `kicad-cli --version` 验证成功
+- [x] 在 KiCad 插件管理器（`Plugin and Content Manager`）中安装 `JLCPCB Fabrication Toolkit` 插件
+- [x] 阅读 [`docs/stage0-circuit-basics.md`](docs/stage0-circuit-basics.md)，建立电压 / 电流 / 电阻 / 功率与闭合回路直觉
+- [x] 独立完成手卡文末 3 道手算题（LED 限流与 BOM 归一化、LDO 发热估算、USB-C 双独立 5.1 kΩ 原因）
+- [x] 在 Wokwi 或 Tinkercad 仿真搭一次「按钮控制 LED」电路，加深对限流与上下拉电阻的直觉
 - [ ] 阅读 [`docs/jlcpcb-smt-guide.md`](docs/jlcpcb-smt-guide.md)，掌握基础库优先、单面贴片、DNP 排针与 3D 方向复核要点
 
 ---

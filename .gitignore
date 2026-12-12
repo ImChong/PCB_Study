@@ -13,3 +13,6 @@ fp-info-cache
 *.swp
 *~
 .DS_Store
+
+# Local explainer video artifacts & render workspace
+explainers/
