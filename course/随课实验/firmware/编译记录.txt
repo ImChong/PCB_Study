@@ -1,0 +1,2 @@
+   text	   data	    bss	    dec	    hex	filename
+   8112	     12	    360	   8484	   2124	vector.elf

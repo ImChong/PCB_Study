@@ -1,0 +1,22 @@
+** Drc report for Beacon.kicad_pcb **
+** Created on 2026-12-23T02:29:02 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.8250 mm, 95.0000 mm): Pad 2 [/A2] of R4 on F.Cu
+    @(138.7125 mm, 95.0000 mm): Pad 2 [/A2] of D2 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,11 @@
+# Companion downloads from the release
+/PCB_Lab.mp4
+/PCB_Labs.zip
+/PCB_Player.zip
+
+# Generated reports and local firmware build files
+/随课实验/*/evidence/
+/随课实验/*/previous.*/
+/随课实验/firmware/sdk/
+/随课实验/firmware/stm32g4xx_hal_conf.h
+/随课实验/firmware/vector.elf

@@ -4,6 +4,12 @@
 
 ---
 
+## 视频课 · 从 USB-C 点灯板到机器人节点
+
+**[下载完整视频（1080p，约 69 分钟）](https://github.com/ImChong/PCB_Study/releases/download/pcb-lab-v1/PCB_Lab.mp4)** · [按章节学习](course/README.md) · [按学习计划查时间点](course/随课实验/计划对照表.md) · [下载随课工程](https://github.com/ImChong/PCB_Study/releases/download/pcb-lab-v1/PCB_Labs.zip)
+
+视频带中文讲解和字幕，可以直接从第一章看起。想跟着操作时，再打开对应的 KiCad 工程。示例未做实板验证，请勿直接投产。
+
 ## 学习路线：两阶段实战项目
 
 1. **v0.1 热身板（Stage 1 · 双层板 · 嘉立创单面 SMT）**
@@ -58,6 +64,7 @@ kicad-cli --version
 |---|---|
 | [`STUDY_PLAN.md`](STUDY_PLAN.md) | **主学习计划（含每步可勾选 Checkbox）与成长追踪总表** |
 | [`README.md`](README.md) | 学习总览、KiCad 10 安装指引与工程导航 |
+| [`course/`](course/README.md) | 视频、离线播放器、字幕、KiCad 教学工程与固件源码 |
 | [`checklist.md`](checklist.md) | 贯穿全程的**发板前检查单**（持续迭代维护）与 ECO 踩坑记录 |
 | [`docs/stage0-circuit-basics.md`](docs/stage0-circuit-basics.md) | Stage 0 零基础电路手卡（原理图直觉 + v0.1 用到的 6 类元件 + 自测计算） |
 | [`docs/jlcpcb-smt-guide.md`](docs/jlcpcb-smt-guide.md) | 嘉立创 SMT 省钱避坑指南（基础库、单面贴片、DNP、DRC 规则与一键导出） |
